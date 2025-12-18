@@ -1,0 +1,91 @@
+.brand-logo{
+    border-radius: 10px;
+    background-color: #6931fa;
+    width: 40px;
+    height: 40px;
+    color: white;
+    text-align: center;
+    display: flex;
+     align-items: center;
+     justify-content: center;  
+}
+
+.nav-image img{
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    
+}
+
+.form-pic{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    color: white;
+    background-color: #3687ff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+}
+
+.total-logo{
+    border-radius: 10px;
+    background-color: #1965fd;
+    width: 40px;
+    height: 40px;
+    color: white;
+    text-align: center;
+    display: flex;
+     align-items: center;
+     justify-content: center;  
+}
+.fav-logo{
+    border-radius: 10px;
+    background-color: #ffa500;
+    width: 40px;
+    height: 40px;
+    color: white;
+    text-align: center;
+    display: flex;
+     align-items: center;
+     justify-content: center;  
+}
+.emer-logo{
+    border-radius: 10px;
+    background-color: #f0002f;
+    width: 40px;
+    height: 40px;
+    color: white;
+    text-align: center;
+    display: flex;
+     align-items: center;
+     justify-content: center;  
+}
+
+.col-bg{
+    background-color: white;
+    border-radius: 20px;
+      transition: all 0.3s ease;
+}
+.col-bg:hover{
+    transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+    
+}
+.header-bg{
+    background-color: #fff8e3;
+}
+.header2-bg{
+    background-color: #fef2f2;
+}
+
+.card-icon{
+    border-radius: 20px;
+    background-color: #e5e9ef;
+    width: fit-content;
+    padding: 5px;
+}
+.pointer {
+    cursor: pointer;
+}
